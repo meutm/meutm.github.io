@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="Ho5O0CQqRw9ewNp7Hy0yQvtVy7VAmxhVs1N-xFY19KE">
 <link rel="icon" type="image/png" href="logo/meu-logo-albastru-fara-scris.png">
 <link rel="apple-touch-icon" href="logo/meu-logo-albastru-fara-scris.png">
 <meta name="theme-color" content="#0a2a8a">
@@ -567,7 +568,7 @@ section,.hero{position:relative}
       <button type="button" id="opt-ro" aria-pressed="true" onclick="setLang('ro')">RO</button>
       <button type="button" id="opt-en" aria-pressed="false" onclick="setLang('en')">EN</button>
     </div>
-    <a href="apply/index.html" class="btn btn-blue sm nav-cta"><span class="ro">Aplică</span><span class="en">Apply</span></a>
+    <a href="apply/" class="btn btn-blue sm nav-cta"><span class="ro">Aplică</span><span class="en">Apply</span></a>
     <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()">
       <svg class="ico" viewBox="0 0 24 24"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
     </button>
@@ -578,7 +579,7 @@ section,.hero{position:relative}
 <div class="sheet" id="sheet">
   <a href="#about"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span class="ro">Despre</span><span class="en">About</span></a>
   <a href="#contact"><svg class="ico" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span class="ro">Contact</span><span class="en">Contact</span></a>
-  <a href="apply/index.html" class="btn btn-blue"><span class="ro">Aplică</span><span class="en">Apply</span></a>
+  <a href="apply/" class="btn btn-blue"><span class="ro">Aplică</span><span class="en">Apply</span></a>
 </div>
 
 <!-- HERO -->
@@ -596,7 +597,7 @@ section,.hero{position:relative}
       <span class="en">Simulate the European Union's legislative process. Become a Member of the European Parliament, a Minister in the Council and part of European democratic history, where, for a few days, Timișoara becomes the heart of Europe.</span>
     </p>
     <div class="ctas rv" style="--d:.38s">
-      <a href="apply/index.html" class="btn btn-ghost"><span class="ro">Aplică acum</span><span class="en">Apply now</span></a>
+      <a href="apply/" class="btn btn-ghost"><span class="ro">Aplică acum</span><span class="en">Apply now</span></a>
     </div>
 
     <div class="hero-stats rv" style="--d:.45s">
@@ -672,7 +673,19 @@ section,.hero{position:relative}
       <div class="rv">
         <p class="eyebrow"><svg class="ico" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="ro">Scrie-ne</span><span class="en">Get in touch</span></p>
         <h2 class="h2"><span class="m ro">Hai să vorbim</span><span class="m en">Let's talk</span><br><span class="serif"><span class="ro">direct</span><span class="en">directly</span></span></h2>
-        <p class="lead"><span class="ro">Scrie-ne la office.meutm@gmail.com și îți răspundem cât mai curând.</span><span class="en">Write to us at office.meutm@gmail.com and we will reply as soon as we can.</span></p>
+        <form class="contact-form" action="https://formspree.io/f/xzdaaepo" method="POST">
+          <div class="form-row">
+            <div class="fg"><label><span class="ro">Prenume</span><span class="en">First name</span></label><input type="text" name="prenume" placeholder="Ion" required></div>
+            <div class="fg"><label><span class="ro">Nume</span><span class="en">Last name</span></label><input type="text" name="nume" placeholder="Popescu" required></div>
+          </div>
+          <div class="fg"><label for="contact-email">Email</label><input id="contact-email" type="email" name="email" placeholder="ion.popescu@email.com" required></div>
+          <div class="fg"><label for="contact-subject"><span class="ro">Subiect</span><span class="en">Subject</span></label><select name="subiect" id="contact-subject"></select></div>
+          <div class="fg"><label><span class="ro">Mesaj</span><span class="en">Message</span></label>
+            <textarea name="mesaj_ro" class="ro" placeholder="Scrie-ne cu ce te putem ajuta..." required></textarea>
+            <textarea name="mesaj_en" class="en" placeholder="Write to us how we can help..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-white"><span class="ro">Trimite mesajul</span><span class="en">Send message</span><svg class="ico go" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        </form>
       </div>
       <div class="rv" style="--d:.1s">
         <p class="eyebrow"><svg class="ico" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="ro">Contact direct</span><span class="en">Direct contact</span></p>
@@ -711,7 +724,7 @@ section,.hero{position:relative}
       </div>
       <div class="footer-col">
         <h5>Contact</h5>
-        <a href="apply/index.html"><span class="ro">Aplică</span><span class="en">Apply</span></a>
+        <a href="apply/"><span class="ro">Aplică</span><span class="en">Apply</span></a>
         <a href="mailto:office.meutm@gmail.com">office.meutm@gmail.com</a>
         <a href="https://www.instagram.com/meu.timisoara/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.tiktok.com/@meu.timisoara" target="_blank" rel="noopener">TikTok</a>
@@ -731,6 +744,7 @@ section,.hero{position:relative}
   <svg class="ico" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
 </button>
 
+<script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@latest/dist/sienna-accessibility.umd.js" defer></script>
 <script>
 document.documentElement.classList.add('js');
 const SUBJ = {
